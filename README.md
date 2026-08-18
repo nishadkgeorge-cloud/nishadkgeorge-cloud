@@ -50,5 +50,5 @@ Figures are drawn from my professional EPK and public release history.
 
 ### Portfolio
 
-- Musician and production portfolio: **link to be added**
+- [Music and production work on YouTube](https://www.youtube.com/nishadgeorge)
 - [Professional audio-engineering case studies](https://github.com/nishadkgeorge-cloud/audio-engineering-portfolio)
